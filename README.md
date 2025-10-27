@@ -1,9 +1,9 @@
 # Spring Boot Redis 自动序列化与反序列化配置与示例
 
-1. Redis 自动序列化与反序列化配置与示例
+1. Redis 自动序列化与反序列化配置与示例：包含 `Jackson2`、`Jackson3`
 2. Redis 注解使用说明、配置与示例
-3. 包含所有 Spring Boot 2.x、3.x、4.x 所有版本（截止到 2025-09-09）
-4. Spring Boot 2.x、3.x、4.x 版本测试见流水线
+3. 包含所有 Spring Boot `2.x`、`3.x`、`4.x` 所有版本（截止到 `2025-10-27`）
+4. Spring Boot `2.x`、`3.x`、`4.x` 版本测试见流水线
 
 ## 分支与版本
 
